@@ -5,7 +5,8 @@ from PIL import Image
 from flask_cors import CORS   # add this import
 
 app = Flask(__name__)
-CORS(app)   # add this line here
+
+CORS(app, origins=["https://plantcare-ai1.vercel.app/"])
 
 # load pretrained model
 model = models.resnet18(pretrained=True)

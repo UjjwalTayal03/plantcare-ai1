@@ -435,7 +435,7 @@ export default function App() {
       const formData = new FormData()
       formData.append("file", file)
       const res = await axios.post(
-        "https://planiaicare-1.onrender.com/predict",
+        "https://plantcare-ai1.onrender.com/predict",
         formData
       )
       setResult(res.data.prediction)
